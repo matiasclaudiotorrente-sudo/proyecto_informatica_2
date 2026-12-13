@@ -1,5 +1,6 @@
  Piano Tiles con Arduino y Processing
- Las fichas caen en una ventana hecha con Processing, se tocan con cuatro pulsadores conectados a un Arduino y cada acierto hace sonar una nota de "Feliz Cumpleaños" en un buzzer. Además, el juego mide cuánto tardás en reaccionar a cada ficha y guarda un ranking en un archivo.
+ 
+ Las fichas caen en una ventana hecha con Processing, se tocan con cuatro pulsadores conectados a un Arduino y cada acierto hace sonar una nota de "Feliz Cumpleaños" en un buzzer.El juego mide cuánto tardás en reaccionar a cada ficha y guarda un ranking en un archivo.
 
 ¿Cómo se juega?
 - Hay 4 carriles, uno por botón. De izquierda a derecha: IZQ, IZQ MED, DER MED y DER.
