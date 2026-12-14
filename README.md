@@ -34,5 +34,5 @@ Archivos: El ranking se escribe con saveStrings y se lee con loadStrings.
 
 Entorno gráfico: La ventana  se dibuja en el ciclo draw() de Processing: carriles, fichas cayendo, puntaje, tiempo de reacción y cuatro pantallas distintas (inicio, jugando, ingreso del nombre y fin) manejadas con una variable de estado. El nombre se escribe con el teclado y el ranking se dibuja recorriendo la lista.
 
-Hardware: Arduino Uno, 4 pulsadores,  1  buzzer pasivo.
+Hardware: Arduino Uno, Shield, Din P6 Hembra y Teclado PS2.
 
